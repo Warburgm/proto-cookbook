@@ -1,6 +1,8 @@
 # Mark's Prototype Cookbook
 
-<img src="thumbnails/thumbnail.png" alt="thumbnail" width="300"/>
+
+
+<img src="thumbnails/map.png" alt="thumbnail" width="300"/>
 
 [![nightly-build](https://github.com/ProjectPythia/cookbook-template/actions/workflows/nightly-build.yaml/badge.svg)](https://github.com/ProjectPythia/cookbook-template/actions/workflows/nightly-build.yaml)
 [![Binder](https://binder.projectpythia.org/badge_logo.svg)](https://binder.projectpythia.org/v2/gh/ProjectPythia/cookbook-template/main?labpath=notebooks)
@@ -11,7 +13,21 @@ This Project Pythia Cookbook covers working with GLM lightning data in Python
 
 ## Motivation
 
-(This cookbook should be useful in learning how to import datasets and integrate them into a cookbooks/presentable project format)
+(This cookbook should be useful in learning how to import datasets and integrate them into a cookbooks/presentable project format. This project demonstrates how to download, filter, and visualize GOES-R GLM (Geostationary Lightning Mapper) data, and overlay lightning strikes on high-resolution shaded relief terrain using OpenTopoMap tiles. The workflow uses Python, Cartopy, and NumPy/Pandas to build a scientifically accurate map aligned in the correct projection.)
+
+This notebook covers:
+
+accessing GLM data from NOAA cloud storage
+
+filtering by time window
+
+cleaning & formatting lightning points
+
+building a stitched shaded relief basemap
+
+plotting lightning over terrain with correct projection alignment
+
+The goal is to provide a clear workflow that can be adapted to any region, storm event, or time period.
 
 ## Authors
 
@@ -25,7 +41,35 @@ This Project Pythia Cookbook covers working with GLM lightning data in Python
 
 ## Structure
 
-(State one or more sections that will comprise the notebook. E.g., _This cookbook is broken up into two main sections - "Foundations" and "Example Workflows."_ Then, describe each section below.)
+(The notebook is organized into three major sections:
+
+1. Data Access
+
+Download GLM L2 data from NOAA AWS (GOES-16 or GOES-19)
+
+Select a time window (example: 18–21Z on 2018-05-15)
+
+Filter flashes within bounding box
+
+2. Basemap Construction
+
+Convert lat/lon to tile coordinates
+
+Fetch shaded relief tiles from OpenTopoMap
+
+Mosaic tiles into a single image
+
+Align tile extent with geographic coordinates
+
+3. Visualization
+
+Display terrain image with correct Mercator projection
+
+Transform GLM points from lat/lon into map projection
+
+Overlay and style the lightning scatter plot
+
+Optional: Add state boundaries or annotations)
 
 ### Section 1 ( Replace with the title of this section, e.g. "Foundations" )
 

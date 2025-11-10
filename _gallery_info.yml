@@ -1,3 +1,24 @@
+thumbnail: Map.png
+tags:
+  domains:
+    - sampledomain
+  packages:
+    - samplepackage
+
+thumbnail: Bolt.png
+tags:
+  domains:
+    - sampledomain
+  packages:
+    - samplepackage
+
+thumbnail: GOES.png
+tags:
+  domains:
+    - sampledomain
+  packages:
+    - samplepackage
+
 thumbnail: thumbnail.png
 tags:
   domains:

@@ -15,7 +15,7 @@ project:
         - file: notebooks/how-to-cite.md
     - title: Introduction
       children:
-        - file: notebooks/notebook-template.ipynb
+        - file: notebooks/notebook1.ipynb
     - title: Xarray Notebook
       children:
 	- file: notebooks/xarray.ipynb 

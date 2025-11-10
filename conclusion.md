@@ -1,0 +1,1 @@
+After analyzing a number of events, it was difficult to visually determine a strong pattern of lightning distribution based on terrain features. This is somewhat expected, specific events with specific synoptic patterns will have to be assessed for the final project, and we expected greater correlations with tornado and wind strength than lightning.
